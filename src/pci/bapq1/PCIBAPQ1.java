@@ -26,6 +26,9 @@ public class PCIBAPQ1 {
         }
            int resta = n1+n2;
            System.out.println("la resta es:" + resta);
+           
+           int division = n1/n2;
+           System.out.println("la division es:"+ division);
     }
     
 }
